@@ -183,3 +183,88 @@
 //   return result
 // }
 // console.log(arr([2, 43, 53, 23, 22, 53, 88, 10]));
+
+//QO'SHIMCHA
+
+//1-mashq
+// let arr = [2, 5, 8, 3, 10]
+// function sum(arr) {
+//   let result = 0
+//   for (let i = 0; i < arr.length; i++) {
+//     result += arr[i]
+//   }
+//   return result
+// }
+// console.log(sum(arr));
+
+//2-mashq
+// function arr(positive) {
+//   let result = []
+//    for (let i = 0; i < positive.length; i++) {
+//     if(positive[i] > 0){
+// result.push(positive[i])
+//     }
+//    }
+//    return result.length
+// }
+// console.log(arr([-2, 5, 0, 8, -1]));
+//3-mashq
+// function arr(num2) {
+//   let result = []
+//   for (let i = 0; i < num2.length; i++) {
+//     result.push(num2[i] * 2)
+//   }
+//   return result
+// }
+// console.log(arr([2, 4, 6]));
+// 4-mashq
+
+// function arr(params) {
+//   let result = []
+//   for (let i = 0; i < params.length; i++) {
+//     if(params[i] > 10){
+// result.push(params[i])
+//     }
+//   }
+//   return result
+// }
+// console.log(arr([4, 15, 8, 23, 10]));
+
+//5-mashq
+// function arr(params) {
+//   return result = params.find((num) => num % 5 === 0)
+// }
+// console.log(arr([3, 7, 15, 20]));
+//6-mashq
+// function arr(params) {
+//   return result = params.toSorted(function(a,b){
+//     return b-a
+//   })
+// }
+// console.log(arr([3, 7, 15, 20]));
+
+//7-mashq
+// function arr(params, k) {
+//   let result = []
+//   for (let i = 0; i < params.length; i++) {
+//     if(params[i] !== k){
+// result.push(params[i])
+//     }
+//   }
+//   return result
+// }
+// console.log(arr([2, 5, 2, 8, 2], 2));
+//8-mashq
+// function arr(params) {
+//   maxNumber = params[0]
+//   for (let i = 0; i < params.length; i++) {
+//     if(maxNumber < params[i]){
+//       maxNumber = params[i]
+//     }
+//   }
+//   return maxNumber
+// }
+// console.log(arr([12, 45, 7, 31]));
+
+//9-mashq
+
