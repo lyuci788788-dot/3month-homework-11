@@ -268,3 +268,94 @@
 
 //9-mashq
 
+// function arr(arr) {
+//   let maxNum = arr[0]
+//   let maxIndex = 0
+
+//   let minNum = arr[0]
+//   let minIndex = 0
+
+//   for (let i = 0; i < arr.length; i++) {
+//     if (maxNum < arr[i]) {
+//       maxNum = arr[i]
+//       maxIndex = i
+//     }    if (minNum > arr[i]) {
+//       minNum = arr[i]
+//       minIndex = i
+//     }
+//   }
+
+//   let start = Math.min(maxIndex, minIndex)
+//   let end = Math.max(maxIndex, minIndex)
+
+//   for (let i = start +1; i < end; i++) {
+//     arr[i] = 0
+
+//   }
+//   return arr
+// }
+// console.log(arr([3, 15, 7, 2, 9, 20, 5]));
+
+//10-mashq
+// function set(arr) {
+
+// return arr.filter((num, i) => i === 0 || num !== arr[i - 1])
+  
+// }
+// console.log(set([1, 2, 2, 3, 3, 3, 4, 1]));
+
+// //11-mashq
+// function index(arr) {
+//   let result = 0
+//   for (let i = 0; i < arr.length; i++) {
+//     if(arr[i] % 2 === 1){
+//       result += i
+//     }
+//   }
+//   return result
+// }
+// console.log(index([2, 5, 8, 3, 7]));
+
+
+//12-mashq
+// function arrr(arr) {
+//   const tosorted = arr.toSorted(function(a, b) {
+//   return  a - b
+//   })
+
+// let set =  [...new Set(tosorted)]
+// return set[set.length-2]
+// }
+// console.log(arrr([12, 45, 23, 45, 31]));
+
+//13-mashq
+// function arrs(arr1, arr2) {
+//   let result = []
+//   for (let i = 0; i < arr2.length; i++) {
+//   if(arr1.includes(arr2[i])){
+// result.push(arr2[i])
+//   }
+//   }
+
+//   return result
+// }
+// console.log(arrs([1, 2, 3, 4], [3, 4, 5, 6]));
+
+//14-mashq
+
+// function arr(arr) {
+//  let result =  arr.filter(num => arr.filter(x => x === num).length >= 2)
+//   return [...new Set(result)]
+// }
+// console.log(arr([2, 5, 2, 8, 5, 9]));
+
+//15-mashq
+// function arr(arr) {
+//   let result = []
+//   for (let i = 0; i < arr.length -1; i++) {
+//   result.push(Math.abs(arr[i] - arr[i + 1]))
+//   }
+ 
+//   return result
+// }
+// console.log(arr([10, 4, 8, 3]));
