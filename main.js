@@ -359,3 +359,22 @@
 //   return result
 // }
 // console.log(arr([10, 4, 8, 3]));
+
+//16-mashq
+// function arr(arr) {
+//   let zero = []
+//   let result = []
+//   for (let i = 0; i < arr.length; i++) {
+//     if(arr[i] === 0){
+// zero.push(arr[i])
+//     }else{
+// result.push(arr[i])
+//     }
+//   }
+
+//   for (let i = 0; i < zero.length; i++) {
+//     result.push(zero[i])
+//   }
+//   return result
+// }
+// console.log(arr([0, 4, 0, 2, 7, 0, 5]));
